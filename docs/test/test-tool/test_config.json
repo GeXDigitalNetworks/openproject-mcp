@@ -1,0 +1,29 @@
+{
+  "environment": {
+    "openproject_url": "https://openproject.gexdigital.net",
+    "test_user_id": 5,
+    "test_project_id": 3,
+    "test_work_package_id": 5138
+  },
+  "test_resources": {
+    "project": {
+      "name": "TEST-REGRESSION-AUTO",
+      "identifier": "test-regression-auto"
+    },
+    "work_package": {
+      "subject": "Test WP for Regression",
+      "type_id": 1,
+      "priority_id": 2
+    }
+  },
+  "output": {
+    "results_dir": "test/results",
+    "template_path": "test/regression/test-regression.md",
+    "timestamp_format": "%Y-%m-%d"
+  },
+  "execution": {
+    "skip_destructive": false,
+    "continue_on_error": true,
+    "verbose": true
+  }
+}
